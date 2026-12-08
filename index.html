@@ -137,10 +137,10 @@
 
             <div class="relative">
                 <div class="aspect-[4/3] rounded-3xl overflow-hidden border border-[#C8964E]/40 bg-[#1D140F] relative">
-                    <!-- IMAGE SLOT 1: HERO MAIN PICTURE -->https
-                    <img id="hero-pic" src=":http://WhatsApp Image 2026-12-08 at 12.42.10 (1).jpeg" class="w-full h-full object-cover pic-moving transition-opacity duration-300">
+                    <!-- IMAGE SLOT 1: HERO MAIN PICTURE -->
+                    <img id="hero-pic" src="IMG_4902.jpeg" alt="Sheth Maneklal Jethabhai Pustakalaya dome building in Ellisbridge" class="w-full h-full object-cover pic-moving transition-opacity duration-300">
                     <div class="absolute bottom-3 left-3 right-3 bg-[#140E0A]/85 backdrop-blur px-4 py-2.5 rounded-xl border border-[#C8964E]/25 flex items-center justify-between text-xs">
-                        <span id="hero-pic-label" class="text-[#F5EDE0]">Reading Hall &amp; Book Shelves</span>
+                        <span id="hero-pic-label" class="text-[#F5EDE0]">Dome Building &amp; Entrance</span>
                         <button type="button" onclick="cycleHeroPic()" class="text-[#E8C082] underline cursor-pointer">Next Pic</button>
                     </div>
                 </div>
@@ -158,7 +158,7 @@
             <div class="lg:col-span-5">
                 <div class="aspect-square rounded-3xl overflow-hidden border border-[#C8964E]/35 bg-[#1D140F]">
                     <!-- IMAGE SLOT 2: ABOUT / HERITAGE PICTURE -->
-                    <img src="http://WhatsApp Image 2026-12-08 at 12.42.11.jpeg" class="w-full h-full object-cover pic-moving">
+                    <img src="IMG_4903.jpeg" alt="M. J. Library heritage building exterior and courtyard" class="w-full h-full object-cover pic-moving">
                 </div>
             </div>
             <div class="lg:col-span-7 space-y-5">
@@ -204,7 +204,7 @@
                 <div class="lib-card card-hover bg-[#1D140F] rounded-3xl overflow-hidden border border-[#C8964E]/25 flex flex-col" data-cat="books">
                     <div class="h-52 overflow-hidden">
                         <!-- IMAGE SLOT 3: CARD 1 PICTURE -->
-                        <img src="http://WhatsApp Image 2026-12-08 at 12.42.11.jpeg" class="w-full h-full object-cover pic-moving">
+                        <img src="IMG_4907.jpeg" alt="Glass-front wooden book cabinets at M. J. Library" class="w-full h-full object-cover pic-moving">
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
@@ -221,7 +221,7 @@
                 <div class="lib-card card-hover bg-[#1D140F] rounded-3xl overflow-hidden border border-[#C8964E]/25 flex flex-col" data-cat="books">
                     <div class="h-52 overflow-hidden">
                         <!-- IMAGE SLOT 4: CARD 2 PICTURE -->
-                        <img src="http://WhatsApp Image 2026-12-08 at 12.42.11.jpeg"  class="w-full h-full object-cover pic-moving">
+                        <img src="IMG_4904.jpeg" alt="Library book shelves and aisle" class="w-full h-full object-cover pic-moving">
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
@@ -238,7 +238,7 @@
                 <div class="lib-card card-hover bg-[#1D140F] rounded-3xl overflow-hidden border border-[#C8964E]/25 flex flex-col" data-cat="reading">
                     <div class="h-52 overflow-hidden">
                         <!-- IMAGE SLOT 5: CARD 3 PICTURE -->
-                        <img src="http://WhatsApp Image 2026-12-08 at 12.42.11 (1).jpeg" class="w-full h-full object-cover pic-moving">
+                        <img src="IMG_4905.jpeg" alt="Reading room and book shelves" class="w-full h-full object-cover pic-moving">
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
@@ -324,11 +324,11 @@
         // Switch between hero pictures
         const heroPics = [
             // IMAGE SLOT 6 (SLIDESHOW PIC 1):
-            { src: "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1000&q=80", label: "Reading Hall & Book Shelves" },
+            { src: "IMG_4902.jpeg", label: "Dome Building & Entrance" },
             // IMAGE SLOT 7 (SLIDESHOW PIC 2):
-            { src: "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=1000&q=80", label: "Book Stacks & Reference Archive" },
+            { src: "IMG_4903.jpeg", label: "Heritage Building & Courtyard" },
             // IMAGE SLOT 8 (SLIDESHOW PIC 3):
-            { src: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=1000&q=80", label: "Quiet Study & Reading Space" }
+            { src: "IMG_4906.jpeg", label: "Book Stacks & Reading Aisle" }
         ];
         let picIdx = 0;
         const heroPicEl = document.getElementById("hero-pic");
