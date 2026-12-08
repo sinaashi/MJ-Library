@@ -238,7 +238,7 @@
                 <div class="lib-card card-hover bg-[#1D140F] rounded-3xl overflow-hidden border border-[#C8964E]/25 flex flex-col" data-cat="reading">
                     <div class="h-52 overflow-hidden">
                         <!-- IMAGE SLOT 5: CARD 3 PICTURE -->
-                        <img src="" alt="Study and reading space" class="w-full h-full object-cover pic-moving">
+                        <img src="WhatsApp Image 2026-12-08 at 12.42.11 (1).jpeg" alt="Study and reading space" class="w-full h-full object-cover pic-moving">
                     </div>
                     <div class="p-6 flex-1 flex flex-col justify-between">
                         <div>
